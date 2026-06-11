@@ -47,7 +47,6 @@ extension=sqlite3
 ## Запуск
 
 ```bash
-composer install              # установка зависимостей
 php migrate.php               # создание таблиц БД + наполнение
 php -S localhost:8000 router.php  # запуск сервера
 ```
